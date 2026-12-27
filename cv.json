@@ -1,170 +1,160 @@
 {
-    "basics": {
-      "name": "Joaquin Ezequiel Alvarez",
-      "label": "Backend Developer",
-      "image": "https://avatars.githubusercontent.com/u/56695905?v=4",
-      "email": "alvarez.joaquinez@gmail.com",
-      "phone": "(+54) 223 6680512",
-      "url": "",
-      "summary": "+2 años de experiencia como Desarrollador Backend. Siempre estoy buscando nuevos retos y oportunidades de aprendizaje que me permitan crecer profesionalmente y contribuir al éxito de los proyectos en los que trabajo.",
-      "location": {
-        "address": "",
-        "postalCode": "7600",
-        "city": "Mar del Plata",
-        "countryCode": "AR",
-        "region": "Buenos Aires"
-      },
-      "profiles": [
-            {
-                "network": "Linkedin",
-                "username": "joalvarezdev",
-                "url": "https://www.linkedin.com/in/joalvarezdev"
-            },
-            {
-                "network": "GitHub",
-                "username": "joalvarezdev",
-                "url": "https://github.com/joalvarezdev"
-            }
-        ]
+  "basics": {
+    "name": "Joaquín Ezequiel Álvarez",
+    "label": "Desarrollador backend Java · IA aplicada",
+    "image": "https://avatars.githubusercontent.com/u/56695905?v=4",
+    "email": "alvarez.joaquinez@gmail.com",
+    "url": "",
+    "summary": "Desarrollador backend con más de 4 años de experiencia en Java y Spring Boot. Integro agentes de IA con sistemas empresariales mediante servidores MCP y desarrollo servicios de facturación electrónica.",
+    "location": {
+      "address": "",
+      "postalCode": "7600",
+      "city": "Mar del Plata",
+      "countryCode": "AR",
+      "region": "Buenos Aires"
     },
-    "work": [
+    "profiles": [
       {
-        "name": "Infosis",
-        "position": "Backend Developer",
-        "url": "https://infosis.tech/",
-        "startDate": "2022-05-01",
-        "endDate": null,
-        "summary": "Me desempeño como desarrollador backend generalmente en Java. En mi primer año realice mantenimiento exclusivo de ZeusCloudERP, luego de tomar experiencia realizamos una integración con Fiserv para auditoria de facturación, implementamos servicios SOAP de AFIP(facturación electrónica Argentina). Actualmente me encuentro actualizando aplicaciones propias de la empresa a versiones nuevas de Spring Boot(3.x.x) y Java 21.",
-        "highlights": [
-          "Started the company"
-        ]
-      }
-    ],
-    "volunteer": [{
-      "organization": "Organization",
-      "position": "Volunteer",
-      "url": "https://organization.com/",
-      "startDate": "2012-01-01",
-      "endDate": "2013-01-01",
-      "summary": "Description…",
-      "highlights": [
-        "Awarded 'Volunteer of the Month'"
-      ]
-    }],
-    "education": [{
-      "institution": "University",
-      "url": "https://institution.com/",
-      "area": "Software Development",
-      "studyType": "Bachelor",
-      "startDate": "2011-01-01",
-      "endDate": "2013-01-01",
-      "score": "4.0",
-      "courses": [
-        "DB1101 - Basic SQL"
-      ]
-    }],
-    "awards": [{
-      "title": "Award",
-      "date": "2014-11-01",
-      "awarder": "Company",
-      "summary": "There is no spoon."
-    }],
-    "certificates": [{
-      "name": "Certificate",
-      "date": "2021-11-07",
-      "issuer": "Company",
-      "url": "https://certificate.com"
-    }],
-    "publications": [{
-      "name": "Publication",
-      "publisher": "Company",
-      "releaseDate": "2014-10-01",
-      "url": "https://publication.com",
-      "summary": "Description…"
-    }],
-    "skills": [
-      {
-        "name": "Git",
-        "level": "",
-        "keywords": []
+        "network": "Linkedin",
+        "username": "joalvarezdev",
+        "url": "https://www.linkedin.com/in/joalvarezdev"
       },
       {
-        "name": "Jira Cloud",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "PostgreSQL",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Java",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Spring Boot",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Maven",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Gradle",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Docker",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Docker-Compose",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Vim",
-        "level": "",
-        "keywords": []
-      },
-      {
-        "name": "Bash",
-        "level": "",
-        "keywords": []
-      }
-    ],
-    "languages": [{
-      "language": "English",
-      "fluency": "Native speaker"
-    }],
-    "interests": [{
-      "name": "Wildlife",
-      "keywords": [
-        "Ferrets",
-        "Unicorns"
-      ]
-    }],
-    "references": [{
-      "name": "Jane Doe",
-      "reference": "Reference…"
-    }],
-    "projects": [
-      {
-        "name": "Project",
-        "startDate": "2019-01-01",
-        "isActive": true,
-        "endDate": "2021-01-01",
-        "description": "Description...",
-        "highlights": [
-          "Won award at AIHacks 2016"
-        ],
-        "url": "https://project.com/"
+        "network": "GitHub",
+        "username": "J0AlvareZ",
+        "url": "https://github.com/J0AlvareZ"
       }
     ]
-  }
+  },
+  "work": [
+    {
+      "name": "Infosis",
+      "position": "Desarrollador backend",
+      "url": "https://infosis.tech/",
+      "startDate": "2022-05-01",
+      "endDate": null,
+      "summary": "Desarrollo de servicios para un ERP en la nube, con foco en integraciones y en un asistente de IA.",
+      "highlights": [
+        "Desarrollé como autor principal el orquestador y el servidor MCP que conectan un asistente conversacional con las APIs del ERP, con unas 60 herramientas (Java 21 y Spring AI).",
+        "Desarrollé servidores MCP internos para consultar SQL Server y PostgreSQL, con acceso por roles mediante Keycloak.",
+        "Soy el principal desarrollador del servicio de facturación electrónica que integra el ERP con ARCA (ex AFIP) por SOAP.",
+        "Implementé la autorización anticipada (CAEA), las facturas de exportación y la factura de crédito electrónica.",
+        "Migré más de cinco servicios a Java 21 y Spring Boot 3, varios de ellos de Maven a Gradle, y actualicé el framework interno a Spring Boot 3.5.",
+        "Incorporé trazas con OpenTelemetry y mejoré el manejo de errores y timeouts en facturación electrónica.",
+        "Participé en la integración con Fiserv para auditoría de facturación."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Tecnológica Nacional (UTN), Mar del Plata",
+      "studyType": "Tecnicatura Superior en Programación (incompleta)"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Java 17/21",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Spring Boot",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Spring AI",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "MCP",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Go",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "SQL Server",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "MongoDB",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Redis",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "ActiveMQ Artemis",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Keycloak",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Docker",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "OpenTelemetry",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Grafana",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Gradle",
+      "level": "",
+      "keywords": []
+    },
+    {
+      "name": "Maven",
+      "level": "",
+      "keywords": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "hey",
+      "isActive": true,
+      "description": "Asistente de voz para trabajar con agentes de Claude Code: escucha, transcribe el pedido, lo envía a la sesión y lee la respuesta.",
+      "highlights": [
+        "Go",
+        "Voz a texto",
+        "Texto a voz"
+      ],
+      "url": ""
+    },
+    {
+      "name": "logwatch",
+      "isActive": true,
+      "description": "Herramienta de terminal que vigila logs en Loki, agrupa errores por patrón y por traza, y genera resúmenes.",
+      "highlights": [
+        "Go",
+        "Loki",
+        "Grafana"
+      ],
+      "url": ""
+    }
+  ]
+}

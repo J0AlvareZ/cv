@@ -5,9 +5,8 @@ import WorldMap from '@/icons/WorldMap.astro'
 import Mail from '@/icons/Mail.astro'
 import Linkedin from '@/icons/Linkedin.astro'
 import GitHub from '@/icons/GitHub.astro'
-import Phone from '@/icons/Phone.astro'
 
-const { name, label, image, email, phone, location, profiles } = basics
+const { name, label, image, email, location, profiles } = basics
 const { city, region } = location
 
 const SOCIAL_ICONS: Record<string, any> = {
@@ -29,31 +28,19 @@ const githubInfo = profiles.find( ({ network }) => network === "GitHub")
                 {city}, {region}
             </span>
         <footer class="print">
-            { email } &bull; { phone } &bull; { linkedInfo?.url } &bull; {githubInfo?.url}
+            { email } &bull; { linkedInfo?.url } &bull; {githubInfo?.url}
         </footer>
         <footer class="no-print">
 
                 {
                     email && (
                         <a
-                            href={`mailto: ${email}`}
+                            href={`mailto:${email}`}
                             title={`Enviar un correo electrónico a ${name} al correo ${email}`}
                             target="_blank"
-                            rel="nooper noreferrer"
+                            rel="noopener noreferrer"
                         >
                             <Mail /> 
-                        </a>
-                    )
-                }
-                {
-                    phone && (
-                        <a
-                            href={`tel: ${phone}`}
-                            title={`Llamar por teléfono a ${name} al número ${phone}`}
-                            target="_blank"
-                            rel="nooper noreferrer"
-                        >
-                            <Phone /> 
                         </a>
                     )
                 }
@@ -66,7 +53,7 @@ const githubInfo = profiles.find( ({ network }) => network === "GitHub")
                                 href={url}
                                 title={`Visitar el perfil de ${name} en ${network}`}
                                 target="_blank"
-                                rel="nooper noreferrer"
+                                rel="noopener noreferrer"
                             >
                                 <Icon /> 
                             </a>

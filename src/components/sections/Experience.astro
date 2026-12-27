@@ -4,11 +4,11 @@ import Section from '@/components/Section.astro'
 import { work } from '@cv'
 ---
 
-<Section title="Experiencia Laboral">
+<Section title="Experiencia laboral">
     <ul>
         { work.map(({ name, startDate, endDate, position, summary, highlights }) =>  {
             const startYear = new Date(startDate).getFullYear()
-            const endYear = endDate != null ? new Date(endDate).getFullYear : "Actual"
+            const endYear = endDate != null ? new Date(endDate).getFullYear() : "Actual"
             const years = `${startYear} - ${endYear}`
             return (
                 <li>
@@ -22,6 +22,9 @@ import { work } from '@cv'
                         </header>
                         <footer>
                             <p>{summary}</p>
+                            <ul class="highlights">
+                                { highlights.map((highlight) => <li>{highlight}</li>) }
+                            </ul>
                         </footer>
                     </article>
                 </li>
@@ -36,6 +39,16 @@ import { work } from '@cv'
         display: flex;
         flex-direction: column;
         gap: 32px;
+    }
+
+    .highlights {
+        gap: 6px;
+        list-style: disc;
+        margin-top: 8px;
+        padding-left: 1.2rem;
+        color: #666;
+        font-size: 0.9rem;
+        line-height: 1.5;
     }
 
     article h3 {

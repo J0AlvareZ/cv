@@ -4,7 +4,7 @@ import Section from '@/components/Section.astro'
 import { projects } from '@cv'
 ---
 
-<Section title="Proyectos">
+<Section title="Proyectos personales">
     <ul>
         {
             projects.map(({ url, description, highlights, name, isActive })=> {
@@ -13,9 +13,11 @@ import { projects } from '@cv'
                         <article>
                             <header>
                                 <h3>
-                                    <a href={url} title={`Ver el proyecto ${name}`}>
-                                        {name}
-                                    </a>
+                                    {
+                                        url
+                                            ? <a href={url} title={`Ver el proyecto ${name}`}>{name}</a>
+                                            : name
+                                    }
                                     {
                                         isActive && <span>&bull;</span>
                                     }
